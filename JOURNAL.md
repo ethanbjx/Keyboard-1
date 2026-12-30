@@ -3,7 +3,7 @@ title: "Custom Keyboard"
 github: "https://github.com/ethanbjx/Keyboard-1"
 description: "A custom Key Board to fit me"
 created_at: "2026-12-21"
-total_time: "20h"
+total_time: "21h 36m"
 ---
 
 # December 23, 2026: Routed PCB, Wired USB-C Port, Boot Switch, Chip .
@@ -99,3 +99,19 @@ Did the 3d cad design for the case and plate and now i need to know where to put
 Added holes for the USB-C connection, screen, and rotary encoder on the plate. It took many tries and errors for the USB-C, as sometimes it would be into the body or the holes did not match the USB-C port, but at last I managed to do it with a 1.25mm curvature.
 
 **Total time spent: 1h**
+
+# December 30, 2026: Redesign case
+<!-- fabricate:entry 8550 -->
+
+![](https://fabricate.hackclub-assets.com/4c33910b11e635fbea4b898e7212de4ce1367fad240c363d314f67881a3e9822/image-png/image.png)
+Added mounting holes to pcb
+![](https://fabricate.hackclub-assets.com/bc681b357035c48280d42a58619d43e1ae6cfc1eafbcec4d3245d5331538d869/image-png/image.png)
+Addedd mounting holes to plate
+![](https://fabricate.hackclub-assets.com/1665ee5f0428b8a131b0c5c223154a708c61feed8b3cb673960474d7d930d14c/image-png/image.png)
+Added tilt to case
+![](https://fabricate.hackclub-assets.com/c2aab61f8bcfafaea2132d6cb44961ab7f53864fb8b279ab6cd1a1c26a4959ec/image-png/image.png)
+Rounded off conners
+
+I really wish my computer was faster as takes soooo lonmg for me to loadd my project and ddo any eddits maybe because my pcb is in the 3d renderer and my laptop has no graphic card but why fusion 360 lag so much.
+
+**Total time spent: 1h 36m**
