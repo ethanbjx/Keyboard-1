@@ -1,0 +1,7 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+PCB,PCB,1,26.60,26.60,https://cart.jlcpcb.com/quote?spm=jlcpcb.Public.2006,JLCPCB,Grant,
+Shipping,Shipping,1,9.90,9.90,,,Grant,
+Filement,Part,1,5.82,5.82,https://my.shp.ee/gg6VdfF1,JianHui Home,Grant,
+Switches,Part,1,29.57,29.57,https://intl.taobao.com/sk/_b.EcWUUw,WuQue Studios,Grant,
+Tax,Tax or fee,1,3.44,3.44,,,Grant,
+Total,,,,75.33,,,,
